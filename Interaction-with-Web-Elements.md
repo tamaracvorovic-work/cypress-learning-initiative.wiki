@@ -2,6 +2,7 @@
 ## Types of locators
 
 * cy.get() - Cypress special method used in order to find any web element in HTML;
+
 Search web element by:
 * tag name
 * id
