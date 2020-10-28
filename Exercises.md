@@ -12,7 +12,7 @@ Write test for next scenario. We want to:
 1. verify the color is changed for each selected item
 1. verify that menu is collapsed after we select the last item
 
-Tips:
+Tips (not necessary to have):
 * try to write a test without repeating the code
 * try to work with objects and variables
 * try to use -for each- loop
